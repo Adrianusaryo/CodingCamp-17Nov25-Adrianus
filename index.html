@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Adrianus</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <style></style>
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-[#141414] nav px-8 py-6 text-white">
+      <div class="text-3xl font-bold">Portfolio</div>
+
+      <!-- Dekstop -->
+      <ul class="flex gap-10 desktop-menu">
+        <li><a href="#home" class="font-semibold text-lg">Beranda</a></li>
+        <li><a href="#profile" class="font-semibold text-lg">Tentang</a></li>
+        <li><a href="#portofolio" class="font-semibold text-lg">Proyek</a></li>
+        <li><a href="#contact" class="font-semibold text-lg">Kontak</a></li>
+      </ul>
+
+      <div class="hidden mobile">
+        <button
+          id="hamburger"
+          type="button"
+          class="absolute right-4 top-6 hidden text-white z-50"
+        >
+          <i class="fa-solid fa-list text-2xl"></i>
+        </button>
+
+        <!-- Mobile  -->
+        <ul
+          id="mobile-menu"
+          class="hidden flex-col absolute top-full right-4 bg-[#141414] w-48 rounded-lg py-4 shadow-lg lg:hidden z-40"
+        >
+          <li>
+            <a
+              href="#home"
+              class="block px-4 py-2 font-semibold hover:bg-gray-700"
+              >Beranda</a
+            >
+          </li>
+          <li>
+            <a
+              href="#profile"
+              class="block px-4 py-2 font-semibold hover:bg-gray-700"
+              >Tentang</a
+            >
+          </li>
+          <li>
+            <a
+              href="#portofolio"
+              class="block px-4 py-2 font-semibold hover:bg-gray-700"
+              >Proyek</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="block px-4 py-2 font-semibold hover:bg-gray-700"
+              >Kontak</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+
+    <main class="bg-[#141414]">
+      <!-- Home Section -->
+      <section
+        id="home"
+        class="min-h-screen flex items-center px-20 py-10 md:py-0 text-white"
+      >
+        <div
+          class="flex flex-col-reverse md:flex-row items-center w-full gap-10"
+        >
+          <div class="w-full md:w-1/2">
+            <h1
+              id="welcome-speech"
+              class="text-4xl md:text-5xl font-bold leading-tight mb-4"
+            >
+              Hi,
+            </h1>
+
+            <p class="text-gray-300 font-medium mb-6">
+              Selamat datang di website portofolio saya. Melalui halaman ini,
+              Anda dapat melihat berbagai kemampuan, proyek yang telah saya
+              kerjakan, serta informasi mengenai diri saya. Jangan ragu untuk
+              menghubungi saya melalui bagian kontak yang tersedia.
+            </p>
+
+            <div class="flex flex-row gap-4">
+              <a
+                href="#"
+                class="bg-blue-900 hover:bg-blue-900 px-5 py-3 rounded-lg font-medium"
+              >
+                Mulai Menjelajah
+              </a>
+              <a
+                href="https://github.com/"
+                target="_blank"
+                class="py-2 rounded-lg font-medium"
+                ><i class="fa-brands fa-github text-4xl"></i
+              ></a>
+              <a
+                href="www.linkedin.com/in/aryo-wicaksono-707093293"
+                target="_blank"
+                class="py-2 rounded-lg font-medium"
+                ><i class="fa-brands fa-linkedin text-4xl"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                class="py-2 rounded-lg font-medium"
+                ><i class="fa-brands fa-instagram text-4xl"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="w-full md:w-1/2 flex justify-center">
+            <div
+              class="w-[360px] h-[450px] rounded-3xl overflow-hidden bg-white shadow-xl"
+            >
+              <img
+                src="img/portofolio-removebg-preview.png"
+                class="w-full h-full object-cover"
+                alt="Foto Profil"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Section -->
+      <section id="profile" class="min-h-fit mb-20 px-20 text-white">
+        <h2 class="text-center text-4xl font-bold pb-10">Profil Pribadi</h2>
+        <div
+          class="p-8 mx-auto max-w-4xl bg-gray-800 border-2 border-blue-700 shadow-xl rounded-2xl"
+        >
+          <p
+            class="font-medium leading-relaxed text-justify text-lg text-gray-300"
+          >
+            Saya Adrianus Aryo, seorang Fresh Graduate jurusan Computer Science
+            Universitas Bina Nusantara. Full Stack Web Developer dengan
+            pengalaman magang selama 1 tahun di Kementerian Perdagangan. Saya
+            terbiasa mengembangkan aplikasi web responsif, mengintegrasikan API
+            untuk pengolahan data, serta menggunakan version control (Git) dalam
+            setiap alur kerja. Saya berkomitmen untuk terus mengembangkan
+            kemampuan teknis dan menciptakan solusi digital yang efektif serta
+            mudah digunakan.
+          </p>
+        </div>
+      </section>
+
+      <!-- Tools Section -->
+      <section class="min-h-20 pb-20 px-20 text-white text-center">
+        <h2 class="text-4xl font-bold py-5">Teknologi yang saya gunakan</h2>
+        <p
+          class="max-w-2xl mb-10 text-center mx-auto font-medium text-gray-300"
+        >
+          Berikut adalah beberapa teknologi yang saya gunakan dalam proses
+          pengembangan aplikasi website, mulai dari pembuatan antarmuka hingga
+          pengelolaan sisi backend.
+        </p>
+        <div class="flex flex-col md:flex-row gap-5 mb-10 justify-center">
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/vs-code.png"
+              class="w-10 h-10 object-contain"
+              alt="VS Code"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Visual Studio Code</h1>
+              <p class="text-sm text-gray-400">Code Editor</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/html.png"
+              class="w-10 h-10 object-contain"
+              alt="HTML"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">HTML</h1>
+              <p class="text-sm text-gray-400">Markup Language</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img src="img/css.svg" class="w-10 h-10 object-contain" alt="CSS" />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">CSS</h1>
+              <p class="text-sm text-gray-400">Styling Language</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/javascript.png"
+              class="w-10 h-10 object-contain"
+              alt="JavaScript"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">JavaScript</h1>
+              <p class="text-sm text-gray-400">Programing Language</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/PHP-logo.svg.png"
+              class="w-10 h-10 object-contain"
+              alt="PHP"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">PHP</h1>
+              <p class="text-sm text-gray-400">Programing Language</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row gap-5 mb-10 justify-center">
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/laravel.png"
+              class="w-10 h-10 object-contain"
+              alt="Laravel"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Laravel</h1>
+              <p class="text-sm text-gray-400">PHP Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/Express.png"
+              class="w-10 h-10 object-contain"
+              alt="Express"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Express.js</h1>
+              <p class="text-sm text-gray-400">Javascript Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/reactJs.png"
+              class="w-10 h-10 object-contain"
+              alt="React"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">React</h1>
+              <p class="text-sm text-gray-400">Javascript Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/vueJs.png"
+              class="w-10 h-10 object-contain"
+              alt="Vue"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Vue.js</h1>
+              <p class="text-sm text-gray-400">Javascript Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/codeigniter.png"
+              class="w-10 h-10 object-contain"
+              alt="CI"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">CodeIgniter</h1>
+              <p class="text-sm text-gray-400">PHP Framework</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row gap-5 mb-10 justify-center">
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/next.png"
+              class="w-10 h-10 object-contain"
+              alt="Next"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Next.js</h1>
+              <p class="text-sm text-gray-400">Javascript Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/bootstrap.png"
+              class="w-10 h-10 object-contain"
+              alt="Bootstrap"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Bootstrap</h1>
+              <p class="text-sm text-gray-400">CSS Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/tailwind.png"
+              class="w-10 h-10 object-contain"
+              alt="Tailwind"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">TailwindCSS</h1>
+              <p class="text-sm text-gray-400">CSS Framework</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/github.svg"
+              class="w-10 h-10 object-contain"
+              alt="GitHub"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">GitHub</h1>
+              <p class="text-sm text-gray-400">Version Control</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center gap-4 p-4 border-2 border-blue-700 rounded-xl"
+          >
+            <img
+              src="img/figma.png"
+              class="w-10 h-10 object-contain"
+              alt="Figma"
+            />
+            <div class="flex flex-col">
+              <h1 class="font-semibold text-lg">Figma</h1>
+              <p class="text-sm text-gray-400">Design Tools</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portofolio -->
+      <section id="portofolio" class="min-h-fit pb-20 px-20 text-center">
+        <h2 class="text-white text-4xl font-bold pb-5">Portofolio</h2>
+        <p class="text-white max-w-2xl mx-auto font-medium pb-10">
+          Berikut merupakan beberapa proyek yang telah saya kembangkan sebagai
+          bagian dari pengalaman dan kemampuan dalam bidang pengembangan web.
+        </p>
+
+        <div
+          class="flex flex-col mx-auto md:flex-row gap-10 justify-center items-center"
+        >
+          <div
+            class="max-w-sm bg-gray-800 rounded-2xl shadow-lg overflow-hidden border"
+          >
+            <!-- Thumbnail -->
+            <img
+              src="img/food-ordering.png"
+              alt="Website Sekolah"
+              class="w-full h-48 object-cover"
+            />
+
+            <!-- Content -->
+            <div class="p-5">
+              <!-- Title -->
+              <h3 class="text-xl font-bold text-white mb-2">Nusantara</h3>
+
+              <!-- Description -->
+              <p class="text-gray-300 text-sm mb-4">
+                Nusantara adalah aplikasi pemesanan makanan yang terintegrasi
+                dengan Midtrans untuk memproses pembayaran secara online.
+              </p>
+
+              <!-- Tech Stack -->
+              <div class="flex flex-wrap justify-center gap-2 mb-5">
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  HTML
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  CSS
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  JavaScript
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  Bootstrap
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  Vue
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  Midtrans
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  Laravel
+                </span>
+              </div>
+
+              <!-- Button -->
+              <a
+                href="#"
+                class="block w-full text-center py-2 bg-blue-900 rounded-xl font-medium text-white"
+              >
+                Lihat Website
+              </a>
+            </div>
+          </div>
+          <div
+            class="max-w-sm bg-gray-800 rounded-2xl shadow-lg overflow-hidden border"
+          >
+            <!-- Thumbnail -->
+            <img
+              src="img/pmse.png"
+              alt="PMSE"
+              class="w-full h-48 object-cover"
+            />
+
+            <!-- Content -->
+            <div class="p-5">
+              <!-- Title -->
+              <h3 class="text-xl font-bold text-white mb-2">PMSE</h3>
+
+              <!-- Description -->
+              <p class="text-gray-300 text-sm mb-4">
+                Website PMSE yang berfungsi untuk melakukan pengawasan
+                perdagangan melalui sistem elektronik.
+              </p>
+
+              <!-- Tech Stack -->
+              <div class="flex flex-wrap justify-center gap-2 mb-5">
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  HTML
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  CSS
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  JavaScript
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  Bootstrap
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  AOS
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  CodeIgniter
+                </span>
+              </div>
+
+              <!-- Button -->
+              <a
+                href="https://simpktn.kemendag.go.id/pmse/#informasi"
+                target="_blank"
+                class="block w-full text-center py-2 bg-blue-900 rounded-xl font-medium text-white"
+              >
+                Lihat Website
+              </a>
+            </div>
+          </div>
+          <div
+            class="max-w-sm bg-gray-800 rounded-2xl shadow-lg overflow-hidden border"
+          >
+            <!-- Thumbnail -->
+            <img
+              src="img/fakestore.png"
+              alt="Website Sekolah"
+              class="w-full h-48 object-cover"
+            />
+
+            <!-- Content -->
+            <div class="p-5">
+              <!-- Title -->
+              <h3 class="text-xl font-bold text-white mb-2">FakeStore</h3>
+
+              <!-- Description -->
+              <p class="text-gray-300 text-sm mb-4">
+                Aplikasi sederhana untuk menampilkan daftar produk secara
+                real-time menggunakan FakeStore API.
+              </p>
+
+              <!-- Tech Stack -->
+              <div class="flex flex-wrap justify-center gap-2 mb-5">
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  HTML
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  TailwindCSS
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  JavaScript
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  React
+                </span>
+                <span
+                  class="px-3 py-1 text-sm bg-gray-700 text-white rounded-lg"
+                >
+                  fakestore API
+                </span>
+              </div>
+
+              <!-- Button -->
+              <a
+                href="https://reactfakestoreapi.vercel.app/product"
+                target="_blank"
+                class="block w-full text-center py-2 bg-blue-900 rounded-xl font-medium text-white"
+              >
+                Lihat Website
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kontak -->
+      <section id="contact" class="min-h-fit pb-20 px-20 text-center">
+        <h2 class="text-white text-4xl font-bold pb-5">Kontak Saya</h2>
+        <p class="text-white max-w-2xl mx-auto font-medium pb-10">
+          Jika Anda ingin berkomunikasi atau bekerja sama, silakan hubungi saya
+          dengan mengisi informasi di bawah ini.
+        </p>
+
+        <div
+          class="w-full flex flex-col md:flex-row gap-10 justify-center px-4"
+        >
+          <div class="w-full max-w-xl bg-gray-800 rounded-2xl shadow-lg p-10">
+            <form class="space-y-6" id="contact-form">
+              <!-- Nama -->
+              <div class="mb-5">
+                <label class="text-gray-300 block text-left font-bold mb-3"
+                  >Nama Lengkap</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Masukkan Nama..."
+                  class="w-full mt-2 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="mb-5">
+                <label class="text-gray-300 block text-left font-bold mb-3"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Masukkan Email..."
+                  class="w-full mt-2 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <!-- Pesan -->
+              <div class="mb-5">
+                <label class="text-gray-300 block mb-3 text-left font-bold"
+                  >Pesan</label
+                >
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Pesan..."
+                  class="w-full mt-2 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                ></textarea>
+              </div>
+
+              <!-- Button -->
+              <button
+                type="submit"
+                class="w-full py-3 rounded-lg bg-blue-900 hover:bg-blue-900 text-white font-semibold text-lg"
+              >
+                Kirim Pesan
+              </button>
+            </form>
+          </div>
+          <div
+            class="w-full max-w-xl bg-gray-700 rounded-2xl shadow-lg p-10 text-white"
+          >
+            <h2 class="text-2xl font-bold mb-5">Preview Input</h2>
+            <div></div>
+            <p><strong>Nama:</strong> <span id="previewName"></span></p>
+            <p><strong>Email:</strong> <span id="previewEmail"></span></p>
+            <p><strong>Pesan:</strong></p>
+            <p id="previewMessage" class="whitespace-pre-wrap"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="footer bg-gray-800 text-white text-center py-5 font-semibold"
+    >
+      <p>© 2025 Adrianus Aryo. Designed with precision.</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

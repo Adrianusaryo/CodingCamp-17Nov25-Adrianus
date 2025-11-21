@@ -1,0 +1,23 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  position: sticky;
+  z-index: 50;
+  top: 0;
+}
+
+@media (max-width: 768px) {
+  .nav ul.desktop-menu {
+    display: none;
+  }
+  #hamburger {
+    display: block;
+  }
+
+  .mobile {
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+  }
+}
